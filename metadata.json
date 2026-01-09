@@ -1,0 +1,5 @@
+{
+  "name": "RCI Dashboard 2026 R1",
+  "description": "Road Condition Index (RCI) Monitoring Dashboard for PT. Bina Sarana Sukses. Visualizes RCI metrics across projects, parameters, and road segments with speed analysis.",
+  "requestFramePermissions": []
+}
